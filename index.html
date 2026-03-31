@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Cost Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-gas-pump"></i> Fuel Cost Calculator</h1>
+            <p>Calculate your trip fuel cost and save money</p>
+        </header>
+        
+        <div class="app-content">
+            <div class="input-section">
+                <h2>Trip Details</h2>
+                <div class="form-group">
+                    <label for="distance">Distance (kilometer)</label>
+                    <input type="number" id="distance" placeholder="Enter trip distance" min="1" value="100">
+                </div>
+                
+                <div class="form-group">
+                    <label for="fuel-consumption">Fuel Consumption (kilometer/liter)</label>
+                    <input type="number" id="fuel-consumption" placeholder="Kilometers per liter" min="1" value="25">
+                </div>
+                
+                <div class="form-group">
+                    <label for="fuel-price">Fuel Price (per kilometer/liter)</label>
+                    <input type="number" id="fuel-price" placeholder="Price per liter" min="0.01" step="0.01" value="3.50">
+                </div>
+                
+                <div class="form-group">
+    <label for="currency">Currency</label>
+    <select id="currency">
+        <option value="₹">INR (₹)</option>
+        <option value="$">USD ($)</option>
+        <option value="AED">AED (د.إ)</option>
+    </select>
+</div>
+                <button class="calculate-btn" id="calculate">Calculate Fuel Cost</button>
+            </div>
+            
+           <div class="result-section">
+    <div class="result-card">
+        <h2 class="result-title">Your Fuel Cost</h2>
+        <div class="fuel-cost" id="cost-result">₹106.61</div>
+        <p>for <span id="result-distance">1</span> kilometer</p>
+        
+        <div class="details">
+            <div class="detail-item">
+                <div class="detail-value" id="fuel-needed">0.04</div>
+                <div class="detail-label">Liters needed</div>
+            </div>
+            
+            <div class="detail-item">
+                <div class="detail-value" id="consumption-rate">10.6</div>
+                <div class="detail-label">km per liter</div>
+            </div>
+        </div>
+        
+        <div class="details">
+            <div class="detail-item">
+                <div class="detail-value" id="price-per-liter">₹106.61</div>
+                <div class="detail-label">Price per liter</div>
+            </div>
+            
+            <div class="detail-item">
+                <div class="detail-value" id="cost-per-km">₹10.06</div>
+                <div class="detail-label">Cost per kilometer</div>
+            </div>
+        </div>
+    </div>
+</div>
+        
+        <div class="additional-features">
+            <h2 class="features-title">Additional Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Multiple Trips</h3>
+                    <p>Save and compare different trips</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Fuel History</h3>
+                    <p>Track fuel price changes over time</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Vehicle Profiles</h3>
+                    <p>Save consumption for multiple vehicles</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Share Results</h3>
+                    <p>Share calculations with others</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="savings-tips">
+            <h2 class="tips-title">Fuel Saving Tips</h2>
+            
+            <div class="tip-item">
+                <div class="tip-icon"><i class="fas fa-tachometer-alt"></i></div>
+                <div>
+                    <h3>Maintain Steady Speed</h3>
+                    <p>Avoid rapid acceleration and braking to improve fuel economy by up to 30%</p>
+                </div>
+            </div>
+            
+            <div class="tip-item">
+                <div class="tip-icon"><i class="fas fa-tire"></i></div>
+                <div>
+                    <h3>Check Tire Pressure</h3>
+                    <p>Properly inflated tires can improve fuel efficiency by up to 3%</p>
+                </div>
+            </div>
+            
+            <div class="tip-item">
+                <div class="tip-icon"><i class="fas fa-weight"></i></div>
+                <div>
+                    <h3>Reduce Vehicle Weight</h3>
+                    <p>Remove unnecessary items from your vehicle to improve MPG</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Fuel Cost Calculator &copy; 2025 | Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i></p>
+        </footer>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
